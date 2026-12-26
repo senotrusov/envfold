@@ -52,7 +52,13 @@ With this configuration:
 
 ## Installation & setup
 
-1. **Build and install from source:**
+1. **Install with Go:**
+
+   ```bash
+   go install github.com/senotrusov/envfold@latest
+   ```
+
+   From a local checkout, you can also run:
 
    ```bash
    just install

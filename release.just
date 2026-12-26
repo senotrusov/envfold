@@ -181,7 +181,7 @@ cross-compile:
   target() {
     output="dist/{{project}}-{{version}}-$1-$2${3:-}"
     echo "Compiling $output" >&2
-    GOOS="$1" GOARCH="$2" CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.Version={{version}}" -o "$output" ./cmd/{{project}}
+    GOOS="$1" GOARCH="$2" CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.Version={{version}}" -o "$output" .
   }
   
   target aix ppc64

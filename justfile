@@ -24,7 +24,7 @@ install: build
 
 # Build the binary for the current OS/Arch
 build:
-  CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.Version={{`just release version`}}" -o bin/{{project}} ./cmd/{{project}}
+  CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.Version={{`just release version`}}" -o bin/{{project}} .
 
 # Remove all build artifacts
 clean:
